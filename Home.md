@@ -13,7 +13,8 @@ After formalising this scenario using Markov Decision Processes (MDPs) and Parti
 Finally we apply Probabilistic Model Checking techniques to the synthesised control policy to verify whether it can be safely deployed on the robot.
 
 A document detailing the theoretical background, as well as the experiments we carried out, can be found here.
-
+All our experiments were carried out on a machine running Ubuntu 12.04 LTS, with processor Intel Core 2 CPU6420 @ 2.13 GHzx2.
+ 
 **What's next?**
 
 In case you have questions, feel free to get in touch with us at the following:
