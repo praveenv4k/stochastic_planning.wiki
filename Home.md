@@ -1,4 +1,4 @@
-Welcome to the **stochastic_planning** wiki!
+## Welcome to the **stochastic_planning** wiki!
 
 Here interested users can understand how to run our code, together with some theory behind this project.
 
