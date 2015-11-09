@@ -1,6 +1,6 @@
 ## Welcome to the **stochastic_planning** wiki!
 
-Here interested users can understand how to run our code, together with some theory behind this project.
+Interested users can find here instructions on how to run our code, together with some theory behind the project.
 
 **What is this project about?**
 
