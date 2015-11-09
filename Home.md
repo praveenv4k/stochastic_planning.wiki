@@ -1,7 +1,17 @@
 Welcome to the **stochastic_planning** wiki!
 
-This
+Here interested users can understand how to run our code, together with some theory behind this project.
 
-tell what can be found in the tutorial
+**What is this project about?**
 
-how to embed full report?
+Our aim is to explore the world of Stochastic Planning, and understand to what extent such techniques can be applied to non-trivial robotic tasks.
+
+To this end, we propose a simple yet challenging scenario, where the humanoid robot iCub tries to catch a ball moved by a human. After formalising this scenario using Markov Decision Processes (MDPs) and Partially Observable Markov Decision Processes (POMDPs), we apply planning techniques to compute a policy which will help iCub reaching the ball.
+
+After the control policy is synthesised, we apply Probabilistic Model Checking techniques to verify whether this policy can be safely deployed on the robot.
+
+A document detailing the theoretical background, as well as the experiments we carried out, can be found here.
+
+**What's next?**
+In case you have questions, feel free to get in touch with us at the following
+{praveen4k, francesco.leofante} at gmail dot com
