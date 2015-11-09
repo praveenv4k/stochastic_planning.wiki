@@ -13,5 +13,6 @@ After the control policy is synthesised, we apply Probabilistic Model Checking t
 A document detailing the theoretical background, as well as the experiments we carried out, can be found here.
 
 **What's next?**
+
 In case you have questions, feel free to get in touch with us at the following
 {praveen4k, francesco.leofante} at gmail dot com
