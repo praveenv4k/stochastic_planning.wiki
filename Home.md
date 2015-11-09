@@ -15,4 +15,5 @@ A document detailing the theoretical background, as well as the experiments we c
 **What's next?**
 
 In case you have questions, feel free to get in touch with us at the following
+
 {praveen4k, francesco.leofante} at gmail dot com
