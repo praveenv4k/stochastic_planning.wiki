@@ -1,6 +1,6 @@
-Welcome to the stochastic_planning wiki!
+Welcome to the **stochastic_planning** wiki!
 
-Few lines about the project
+This
 
 tell what can be found in the tutorial
 
